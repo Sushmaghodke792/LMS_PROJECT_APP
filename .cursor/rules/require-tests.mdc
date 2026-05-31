@@ -1,0 +1,18 @@
+---
+description: Require tests for new features and components
+globs: client/src/**/*
+alwaysApply: false
+---
+
+# Testing Requirements
+
+Every new module or component MUST include tests.
+
+# Test Runners
+
+- **Vitest**: `cd client && npm run test:vitest`
+- **Jest (CRA)**: `cd client && npm test -- --watchAll=false`
+
+# File Naming
+
+- Vitest: `ComponentName.test.jsx` alongside source file

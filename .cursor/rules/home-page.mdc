@@ -1,0 +1,28 @@
+---
+description: Home page module requirements for the LMS portal
+globs: client/src/modules/Home.js,client/src/components/home/**/*
+alwaysApply: false
+---
+
+# Home Page Module
+
+File: `client/src/modules/Home.js`
+
+## Required Sections
+
+1. **Hero** — Brand headline, description, CTA buttons (Explore Courses, Register Now)
+2. **Popular Courses** — Featured tracks C1, C2, C3 from `/api/courses`
+3. **Course Offers** — Promotional grid from course API data
+4. **External Data Card** — Live feed via `/api/external-data` proxy
+5. **Feature Boxes** — Student, Faculty, Admin dashboard highlights
+
+## Components
+
+- `components/home/PopularCourses.js`
+- `components/home/CourseOffers.js`
+- `components/home/ExternalDataCard.js`
+
+## Design
+
+- Responsive Bootstrap grid (`Row`, `Col`)
+- Hero uses gradient background from `styles/global.css`

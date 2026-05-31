@@ -1,0 +1,73 @@
+---
+description: Admin-only Contact Us CRUD — MySQL lms_portal.ContactUs
+globs: client/src/components/contact/ContactUsCrudPanel.jsx,client/src/components/contact/ContactUsCrudTable.jsx,client/src/components/contact/ContactUsEditModal.jsx,client/src/modules/dashboard/AdminDashboard.js,client/src/services/contactService.js,api/src/features/contact/**/*
+alwaysApply: false
+---
+
+# Contact Us CRUD (Admin Only)
+
+## MySQL — phpMyAdmin
+
+- **URL:** http://localhost/phpmyadmin/index.php?route=/database/structure&db=lms_portal
+- **Database:** `lms_portal`
+- **Table:** `ContactUs`
+
+```sql
+CREATE TABLE ContactUs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  designation VARCHAR(100) NOT NULL,
+  location VARCHAR(150) NOT NULL,
+  email VARCHAR(100) NOT NULL,
+  phone VARCHAR(30) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+## API (`/api/contact`)
+
+| Method | Path | Auth | Description |
+|--------|------|------|-------------|
+| POST | `/` | Public | Submit contact form |
+| GET | `/` | Admin JWT | List all submissions |
+| GET | `/:id` | Admin JWT | Get one record |
+| PUT | `/:id` | Admin JWT | Update record |
+| DELETE | `/:id` | Admin JWT | Delete record |
+
+Use `authenticate` + `authorize('admin')` on all routes except POST.
+
+## React Components (LMS UI)
+
+| Component | File | Role |
+|-----------|------|------|
+| **ContactUsCrudPanel** | `ContactUsCrudPanel.jsx` | Container: fetch, refresh, edit/delete handlers |
+| **ContactUsCrudTable** | `ContactUsCrudTable.jsx` | Responsive striped table, mailto/tel links |
+| **ContactUsEditModal** | `ContactUsEditModal.jsx` | Edit form + React validation |
+| **ContactUsForm** | `ContactUsForm.js` | Public submit (not CRUD) |
+
+**Integration:** `AdminDashboard.js` renders `<ContactUsCrudPanel />` only — not in public nav.
+
+**Service:** `client/src/services/contactService.js` — JWT via Axios interceptor.
+
+## Table UI Rules
+
+- Responsive Bootstrap `table-responsive` + striped/hover
+- Columns: ID, Name, Designation, Location, Email, Phone, Submitted, Actions
+- Hide non-critical columns on small screens (`d-none d-md-table-cell`, etc.)
+- **Email:** `<a href="mailto:{email}">` — opens default mail client
+- **Phone:** `<a href="tel:{digits}">` — optional dial link
+- **Submitted:** `toLocaleString()` with dateStyle + timeStyle
+- **Edit** → modal; **Delete** → confirm → refresh list
+- **Refresh** button in panel header
+
+## Public vs Admin
+
+| Feature | Route | Who |
+|---------|-------|-----|
+| Submit form | `/contact` | Everyone |
+| View/edit/delete | `/dashboard/admin` | Admin only (ADM001) |
+
+## Demo
+
+- Admin login: **ADM001** / **admin123**
+- Protected route: `ProtectedRoute` with `allowedRoles={['admin']}`

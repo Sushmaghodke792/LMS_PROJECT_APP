@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What is AI Skills 4 You?",
+    "answer": "AI Skills 4 You is a learning management platform offering training tracks in MEAN, MERN, and DevOps with role-based dashboards for students, faculty, and admins."
+  },
+  {
+    "id": 2,
+    "question": "How do I register for a course?",
+    "answer": "Navigate to the Registration page, complete the form with your details, and you will be assigned a Student role to begin onboarding."
+  },
+  {
+    "id": 3,
+    "question": "What payment methods are supported?",
+    "answer": "The Subscription page supports credit card processing and regional gateways such as PayPal. Additional RBI-compliant channels can be configured by admins."
+  },
+  {
+    "id": 4,
+    "question": "How do I access my dashboard?",
+    "answer": "Sign in with your User ID and password. You will be routed to the Student, Faculty, or Admin dashboard based on your role."
+  },
+  {
+    "id": 5,
+    "question": "Can faculty grade assignments through the portal?",
+    "answer": "Yes. Faculty members can review submissions, grade assignments, and monitor student progress from the Faculty Dashboard."
+  }
+]

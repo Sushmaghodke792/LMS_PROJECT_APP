@@ -1,0 +1,30 @@
+---
+description: Registration module with user type selection
+globs: client/src/modules/Registration.js
+alwaysApply: false
+---
+
+# Registration Module
+
+File: `client/src/modules/Registration.js`
+
+## User Type Selection
+
+- Display Student, Faculty, Admin options — all enabled
+- User selects role at registration
+- Redirects to matching role dashboard after signup
+
+## Form Fields
+
+- User Type, User ID (optional), First Name, Last Name, Email, Phone, Password, Course Interest (students)
+
+## Behavior
+
+- POST to `/api/auth/register` with selected `userType`
+- Redirect to role dashboard on success (student/faculty/admin)
+- Responsive Bootstrap form layout
+- SPA navigation via react-router Link
+
+## Restrictions
+
+- Dashboard RBAC still applies after login (student cannot manage faculty/admin from dashboard)

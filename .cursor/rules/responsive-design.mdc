@@ -1,0 +1,13 @@
+---
+description: Responsive design standards using Bootstrap
+globs: client/src/**/*.{js,css,jsx}
+alwaysApply: false
+---
+
+# Responsive Design Rules
+
+- Use Bootstrap 5 grid: `Container`, `Row`, `Col` with breakpoints
+- Cards: `Row xs={1} md={2} lg={3}` for responsive grids
+- Navbar: `expand="lg"` with burger menu on mobile
+- Tables: wrap in `<Table responsive>`
+- Import Bootstrap CSS in `client/src/index.js`

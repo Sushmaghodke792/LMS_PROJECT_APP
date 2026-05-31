@@ -1,0 +1,31 @@
+---
+description: React app setup and conventions for the LMS client portal
+globs: client/**/*
+alwaysApply: false
+---
+
+# React App Setup (Create React App)
+
+- Client app lives in `client/` (created via `npx create-react-app`)
+- Start dev server: `cd client && npm start` → http://localhost:3000
+- Build: `cd client && npm run build`
+- API base URL: `REACT_APP_API_BASE_URL=http://localhost:5000/api`
+
+# Folder Structure
+
+```
+client/src/
+├── components/    # Reusable UI
+├── modules/       # Page-level modules (routes)
+├── data/          # Static JSON
+├── services/      # Axios API calls
+├── context/       # AuthContext
+├── routes/        # AppRoutes.js
+└── styles/        # global.css
+```
+
+# Conventions
+
+- Functional components with hooks only
+- Page modules in `modules/`, not `pages/`
+- API calls in `services/` via shared `api.js`

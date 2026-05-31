@@ -1,0 +1,318 @@
+:root {
+  --lms-primary: #2563eb;
+  --lms-primary-dark: #1d4ed8;
+  --lms-accent: #7c3aed;
+  --lms-dark: #0f172a;
+  --lms-light-bg: #f8fafc;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--lms-light-bg);
+  color: #1e293b;
+}
+
+/* Navbar */
+.lms-navbar {
+  background: linear-gradient(135deg, var(--lms-dark) 0%, #1e3a5f 100%);
+}
+
+.brand-text {
+  color: #fff !important;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.nav-link-custom {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.sign-in-link {
+  background-color: var(--lms-primary);
+  border-radius: 0.375rem;
+  margin-left: 0.25rem;
+}
+
+.sign-in-link:hover,
+.sign-in-link.active {
+  background-color: var(--lms-primary-dark) !important;
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, var(--lms-primary) 0%, var(--lms-accent) 100%);
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, var(--lms-dark) 0%, #1e3a5f 100%);
+}
+
+/* Cards & Sections */
+.course-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.offers-section {
+  background-color: #fff;
+}
+
+.offer-card {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+
+.offer-badge {
+  display: inline-block;
+  background: var(--lms-dark);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+}
+
+.offer-text {
+  color: #92400e;
+  font-weight: 600;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  transition: box-shadow 0.2s ease;
+}
+
+.feature-box:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Category pills */
+.category-nav .category-pill {
+  border-radius: 2rem;
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.category-nav .nav-link.active {
+  background-color: var(--lms-primary) !important;
+  border-color: var(--lms-primary);
+  color: #fff !important;
+}
+
+/* Subscription plans */
+.plan-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-2px);
+}
+
+.plan-selected {
+  border: 2px solid var(--lms-primary) !important;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.2) !important;
+}
+
+/* Dashboard */
+.dashboard-stat {
+  background: #fff;
+}
+
+/* FAQ */
+.faq-accordion .accordion-button:not(.collapsed) {
+  background-color: #eff6ff;
+  color: var(--lms-primary-dark);
+}
+
+/* Footer */
+.lms-footer {
+  background: var(--lms-dark);
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-right: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.contact-us-form .form-control.is-invalid {
+  background-image: none;
+}
+
+/* Contact Us Admin CRUD */
+.contact-crud-table-wrap {
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.contact-crud-table thead th {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6c757d;
+  white-space: nowrap;
+}
+
+.contact-crud-table tbody td {
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.contact-email-link {
+  color: #0d6efd;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.contact-email-link:hover {
+  text-decoration: underline;
+}
+
+.contact-phone-link {
+  color: #198754;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.contact-phone-link:hover {
+  text-decoration: underline;
+}
+
+.contact-crud-panel .card-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 767.98px) {
+  .contact-crud-table tbody td[data-label='Name'] small {
+    display: block;
+    margin-top: 0.15rem;
+  }
+}
+
+.contact-info-card {
+  background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+}
+
+/* External Data Table */
+.external-data-table-wrap {
+  max-height: 70vh;
+  overflow: auto;
+}
+
+.external-data-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f8fafc;
+  z-index: 2;
+  white-space: nowrap;
+}
+
+.external-data-table .column-filter-row th {
+  top: 38px;
+  background: #fff;
+  z-index: 1;
+}
+
+.external-data-table .column-filter-row input {
+  min-width: 90px;
+  font-weight: normal;
+}
+
+.external-data-table tbody td {
+  vertical-align: middle;
+  font-size: 0.9rem;
+}
+
+/* Sign In */
+.signin-wrapper {
+  background: #fff;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.signin-brand {
+  background: linear-gradient(135deg, var(--lms-primary) 0%, var(--lms-accent) 100%);
+}
+
+.signin-features li {
+  padding: 0.35rem 0;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.signin-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* Registration user type */
+.user-type-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.user-type-card.selected {
+  border-color: var(--lms-primary);
+  background: #eff6ff;
+}
+
+.user-type-card.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+  .hero-section .display-4 {
+    font-size: 2rem;
+  }
+
+  .sign-in-link {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-heading h2 {
+    font-size: 1.5rem;
+  }
+}

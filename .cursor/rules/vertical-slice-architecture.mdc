@@ -1,0 +1,30 @@
+---
+description: Vertical slice architecture for the LMS monorepo
+alwaysApply: true
+---
+
+# Vertical Slice Architecture
+
+Organize code by **feature**, not by technical layer.
+
+# Monorepo Layout
+
+```
+LMS_PROJECT_APP/
+├── api/          # Node.js + Express backend
+│   └── src/features/
+├── client/       # React CRA frontend
+│   └── src/modules/
+└── .cursor/
+    ├── rules/
+    └── skills/
+```
+
+# API Feature Slice
+
+Each feature in `api/src/features/<name>/`:
+- `<name>.routes.js` → `<name>.controller.js` → `<name>.service.js`
+
+# Client Modules
+
+Page features in `client/src/modules/<ModuleName>.js`

@@ -1,0 +1,30 @@
+---
+description: LMS React project folder structure and conventions
+globs: client/src/**/*
+alwaysApply: false
+---
+
+# LMS Client Structure
+
+```
+client/src/
+├── components/
+│   ├── auth/          # ProtectedRoute
+│   ├── common/        # PageHero, shared UI
+│   ├── courses/       # CourseCard
+│   ├── home/          # PopularCourses, CourseOffers, ExternalDataCard
+│   └── layout/        # Header, Footer, MainLayout
+├── modules/           # Page modules (Home, Courses, SignIn, dashboard/)
+├── context/           # AuthContext
+├── data/              # Static JSON fallbacks
+├── routes/            # AppRoutes
+├── services/          # api.js, courseService, authService, faqService
+└── styles/            # global.css
+```
+
+# Conventions
+
+- Modules go in `modules/`, reusable UI in `components/`
+- API calls go in `services/`, never directly in modules
+- Use PostgreSQL-backed API with server-side fallbacks
+- Create React App only — do not migrate to Vite

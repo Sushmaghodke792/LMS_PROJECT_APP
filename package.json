@@ -1,0 +1,21 @@
+{
+  "name": "lms-project-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Skills 4 You — LMS monorepo (api + client)",
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "api:install": "cd api && npm install",
+    "api:dev": "cd api && npm run dev",
+    "api:setup": "cd api && npm run db:setup",
+    "mysql:init": "cd api && npm run mysql:init",
+    "client:install": "cd client && npm install",
+    "client:start": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "client:test": "cd client && npm run test:vitest",
+    "install:all": "npm run api:install && npm run client:install",
+    "setup": "npm run db:up && npm run install:all && npm run api:setup",
+    "start": "npm run client:start"
+  }
+}

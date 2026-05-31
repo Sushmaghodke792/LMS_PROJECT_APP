@@ -1,0 +1,49 @@
+---
+description: Role-based dashboard module requirements with RBAC
+globs: client/src/modules/dashboard/**/*
+alwaysApply: false
+---
+
+# Dashboard Modules
+
+Files: `client/src/modules/dashboard/StudentDashboard.js`, `FacultyDashboard.js`, `AdminDashboard.js`
+
+## Access Control (SPA Protected Routes)
+
+- Protected by `ProtectedRoute` with role checks
+- Unauthenticated → redirect to `/sign-in`
+
+## Student Dashboard
+
+- Search courses by title/category
+- Subscribe and Purchase courses
+- View enrolled courses and assignments
+- **Cannot** add or edit Faculty/Admin users
+
+## Faculty Dashboard
+
+- Add and edit **Student** accounts only
+- Create new courses
+- **Cannot** add or edit Admin accounts
+
+## Admin Dashboard
+
+- Add and edit **Student** and **Faculty** accounts
+- Create and delete courses
+- Full user management console
+- **Contact Us CRUD** — view/edit/delete `ContactUs` MySQL records (admin only)
+  - Email links use `mailto:` redirect
+  - Components: `ContactUsCrudTable.jsx`, `ContactUsEditModal.jsx`
+
+## RBAC Summary
+
+| Action | Student | Faculty | Admin |
+|--------|---------|---------|-------|
+| Self-register | ✅ (student only) | ❌ | ❌ |
+| Add student | ❌ | ✅ | ✅ |
+| Edit student | ❌ | ✅ | ✅ |
+| Add faculty | ❌ | ❌ | ✅ |
+| Edit faculty | ❌ | ❌ | ✅ |
+| Create course | ❌ | ✅ | ✅ |
+| Delete course | ❌ | ❌ | ✅ |
+| Search/purchase courses | ✅ | ❌ | ❌ |

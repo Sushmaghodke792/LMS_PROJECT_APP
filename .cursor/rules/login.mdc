@@ -1,0 +1,23 @@
+---
+description: Login module rules for LMS SPA authentication
+globs: client/src/modules/SignIn.js,client/src/components/auth/**/*
+alwaysApply: false
+---
+
+# Login Module Rules
+
+- Login is handled via Sign In module at `/sign-in`
+- Use `SignInForm` component for UI
+- Authenticate through `/api/auth/login`
+- Redirect to role-based dashboard after successful login
+- Show descriptive error messages on failure
+- Link to Registration for new users
+- Must remain part of Single Page Application (react-router-dom)
+
+## RBAC After Login
+
+| Role | Dashboard Route |
+|------|----------------|
+| student | /dashboard/student |
+| faculty | /dashboard/faculty |
+| admin | /dashboard/admin |

@@ -1,0 +1,33 @@
+---
+description: External data integration module with JSONPlaceholder users API
+globs: client/src/modules/ExternalData.js,client/src/components/home/ExternalDataCard.js,client/src/services/externalDataService.js,api/src/features/external-data/**/*
+alwaysApply: false
+---
+
+# External Data Module
+
+## Source API
+
+[JSONPlaceholder Users API](https://jsonplaceholder.typicode.com/users)
+
+## Page: `/external-data`
+
+- Menu label: **External Data**
+- Display **all records** in responsive Bootstrap table
+- Columns: ID, Name, Username, Email, Phone, Website, Company, City, Address
+
+## Filtering
+
+1. **Per-column filters** — input row under table headers for each column
+2. **Global search** — choose column (or All Columns) + search text
+3. **Clear All Filters** button resets everything
+
+## API Flow
+
+Browser → `GET /api/external-data` → JSONPlaceholder `/users` (all records)
+
+## Requirements
+
+- Responsive `Table` with horizontal scroll on mobile
+- Sticky header + filter row
+- Record count badge: "Showing X of Y"

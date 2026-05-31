@@ -1,0 +1,188 @@
+:root {
+  --lms-primary: #2563eb;
+  --lms-primary-dark: #1d4ed8;
+  --lms-accent: #7c3aed;
+  --lms-dark: #0f172a;
+  --lms-light-bg: #f8fafc;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--lms-light-bg);
+  color: #1e293b;
+}
+
+/* Navbar */
+.lms-navbar {
+  background: linear-gradient(135deg, var(--lms-dark) 0%, #1e3a5f 100%);
+}
+
+.brand-text {
+  color: #fff !important;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.nav-link-custom {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.sign-in-link {
+  background-color: var(--lms-primary);
+  border-radius: 0.375rem;
+  margin-left: 0.25rem;
+}
+
+.sign-in-link:hover,
+.sign-in-link.active {
+  background-color: var(--lms-primary-dark) !important;
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, var(--lms-primary) 0%, var(--lms-accent) 100%);
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, var(--lms-dark) 0%, #1e3a5f 100%);
+}
+
+/* Cards & Sections */
+.course-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.offers-section {
+  background-color: #fff;
+}
+
+.offer-card {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+
+.offer-badge {
+  display: inline-block;
+  background: var(--lms-dark);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+}
+
+.offer-text {
+  color: #92400e;
+  font-weight: 600;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  transition: box-shadow 0.2s ease;
+}
+
+.feature-box:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Category pills */
+.category-nav .category-pill {
+  border-radius: 2rem;
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.category-nav .nav-link.active {
+  background-color: var(--lms-primary) !important;
+  border-color: var(--lms-primary);
+  color: #fff !important;
+}
+
+/* Subscription plans */
+.plan-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-2px);
+}
+
+.plan-selected {
+  border: 2px solid var(--lms-primary) !important;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.2) !important;
+}
+
+/* Dashboard */
+.dashboard-stat {
+  background: #fff;
+}
+
+/* FAQ */
+.faq-accordion .accordion-button:not(.collapsed) {
+  background-color: #eff6ff;
+  color: var(--lms-primary-dark);
+}
+
+/* Footer */
+.lms-footer {
+  background: var(--lms-dark);
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-right: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.contact-info-card {
+  background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+}
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+  .hero-section .display-4 {
+    font-size: 2rem;
+  }
+
+  .sign-in-link {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-heading h2 {
+    font-size: 1.5rem;
+  }
+}

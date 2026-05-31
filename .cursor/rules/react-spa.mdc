@@ -1,0 +1,30 @@
+---
+description: SPA routing rules for the LMS portal
+globs: client/src/routes/**/*
+alwaysApply: false
+---
+
+# Single Page Application Rules
+
+- Use `BrowserRouter` in App.js — never use full page reloads
+- All routes defined in `routes/AppRoutes.js`
+- Modules imported from `modules/` directory
+- Use `<Link>` and `<NavLink>` for navigation
+- Wrap authenticated routes with `ProtectedRoute`
+
+# Route Map
+
+| Path | Module | Auth |
+|------|--------|------|
+| `/` | Home | Public |
+| `/courses` | Courses | Public |
+| `/registration` | Registration | Public |
+| `/external-data` | ExternalData | Public |
+| `/faq` | FAQ | Public |
+| `/subscription` | Subscription | Public |
+| `/contact` | Contact | Public |
+| `/users` | Users | Public |
+| `/sign-in` | SignIn | Public |
+| `/dashboard/student` | StudentDashboard | student |
+| `/dashboard/faculty` | FacultyDashboard | faculty |
+| `/dashboard/admin` | AdminDashboard | admin |

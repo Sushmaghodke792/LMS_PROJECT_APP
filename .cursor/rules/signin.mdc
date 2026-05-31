@@ -1,0 +1,39 @@
+---
+description: Sign In authentication module requirements
+globs: client/src/modules/SignIn.js,client/src/components/auth/**/*
+alwaysApply: false
+---
+
+# Sign In Module
+
+Files:
+- `client/src/modules/SignIn.js` — SPA route module
+- `client/src/components/auth/SignInForm.js` — responsive sign-in UI
+
+## Form Fields
+
+- User ID, Password
+
+## SPA Behavior
+
+- Part of react-router SPA — no page reload
+- POST to `/api/auth/login`
+- Store JWT in `localStorage` as `authToken`
+- Route by role:
+  - student → `/dashboard/student`
+  - faculty → `/dashboard/faculty`
+  - admin → `/dashboard/admin`
+
+## Responsive Design
+
+- Split layout on desktop (brand panel + form)
+- Stacked single column on mobile
+- Bootstrap grid and full-width submit button
+
+## Demo Accounts
+
+| User ID | Password | Role |
+|---------|----------|------|
+| STU001 | student123 | Student |
+| FAC001 | faculty123 | Faculty |
+| ADM001 | admin123 | Admin |

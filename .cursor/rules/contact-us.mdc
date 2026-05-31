@@ -1,0 +1,44 @@
+---
+description: Contact Us module with responsive validated form
+globs: client/src/modules/Contact.js,client/src/components/contact/**/*,client/src/utils/contactValidation.js
+alwaysApply: false
+---
+
+# Contact Us Module
+
+Files:
+- `client/src/modules/Contact.js` — SPA route module (`/contact`)
+- `client/src/components/contact/ContactUsForm.js` — responsive form component
+- `client/src/utils/contactValidation.js` — React validation helpers
+
+## Form Fields (all required)
+
+| Field | Validation |
+|-------|------------|
+| Name | Min 2 chars, letters/spaces/apostrophe/hyphen |
+| Designation | Min 2 chars |
+| Location | Min 2 chars |
+| Email | Valid email format |
+| Phone | Min 10 digits, valid phone pattern |
+
+## Behavior
+
+- Public route — no authentication required
+- React state validation on blur and submit (no HTML5-only validation)
+- Bootstrap `isInvalid` + `Form.Control.Feedback` for field errors
+- POST to `/api/contact` → MySQL table `ContactUs` in database `lms_portal`
+- Client service: `client/src/services/contactService.js`
+- API: `api/src/features/contact/` (routes, controller, service)
+- Responsive Bootstrap grid: 2 columns on `md+`, stacked on mobile
+- Full-width Submit button on mobile
+
+## Admin CRUD
+
+- See `contact-us-crud.mdc` — list/edit/delete on Admin Dashboard only
+- GET `/api/contact` requires admin JWT (not public)
+
+## Restrictions
+
+- Do not remove contact info sidebar card
+- Menu label: **Contact** → `/contact`
+- Do not expose CRUD table on public routes

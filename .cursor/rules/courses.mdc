@@ -1,0 +1,20 @@
+---
+description: Courses catalog module requirements
+globs: client/src/modules/Courses.js,client/src/components/courses/**/*
+alwaysApply: false
+---
+
+# Courses Module
+
+File: `client/src/modules/Courses.js`
+
+## Requirements
+
+- Category filters: All, MEAN, MERN, DevOps
+- Fetch courses from `/api/courses?category=<name>`
+- Display stack badges (MongoDB, Express, React, Node, etc.)
+- Use `CourseCard` component in responsive grid
+
+## Service
+
+- `client/src/services/courseService.js` → `getCourses()`, `getCoursesByCategory()`

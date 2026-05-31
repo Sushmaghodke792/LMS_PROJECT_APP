@@ -1,0 +1,23 @@
+---
+alwaysApply: true
+description: LMS portal core standards — React CRA SPA with Bootstrap
+---
+
+# LMS Portal — Core Standards
+
+- Frontend MUST be React via `npx create-react-app` in `client/`
+- Application MUST be a Single Page Application using `react-router-dom`
+- All layouts MUST be responsive using Bootstrap 5 and `react-bootstrap`
+- Brand name: **AI Skills 4 You**
+- Frontend: `client/` | Backend: `api/`
+- Page modules live in `client/src/modules/`
+
+# Feature Rules
+
+See dedicated rules: `home-page.mdc`, `courses.mdc`, `registration.mdc`, `signin.mdc`, `external-data.mdc`, `contact-us.mdc`, `contact-us-crud.mdc`, `dashboard.mdc`
+
+# Tech Stack
+
+- **Client:** React, react-router-dom, Bootstrap 5, Axios, Vitest
+- **API:** Node.js, Express, PostgreSQL, JWT auth
+- API base: `REACT_APP_API_BASE_URL` (default: `http://localhost:5000/api`)
